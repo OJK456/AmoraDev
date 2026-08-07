@@ -1,0 +1,348 @@
+### 1. `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>عمّوره | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <a href="#home" class="logo">
+                <span>ع</span>
+                عمّوره
+            </a>
+
+            <nav>
+                <a href="#home">الرئيسية</a>
+                <a href="#about">عني</a>
+                <a href="#skills">مهاراتي</a>
+                <a href="#projects">مشاريعي</a>
+                <a href="#contact">تواصل معي</a>
+            </nav>
+
+            <button id="menuBtn" class="menu-btn">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- Hero -->
+    <main>
+
+        <section id="home" class="hero">
+            <div class="container hero-content">
+
+                <div class="hero-text reveal">
+
+                    <span class="small-title">
+                        👋 أهلاً، أنا
+                    </span>
+
+                    <h1>
+                        عمّوره
+                    </h1>
+
+                    <h2>
+                        مطور ألعاب ومواقع
+                    </h2>
+
+                    <p>
+                        أحب صناعة الألعاب والمواقع والتجارب الرقمية،
+                        وأحوّل الأفكار إلى مشاريع حقيقية باستخدام البرمجة والإبداع.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary">
+                            مشاهدة مشاريعي
+                        </a>
+
+                        <a href="#contact" class="btn secondary">
+                            تواصل معي
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="hero-card reveal">
+
+                    <div class="code-window">
+
+                        <div class="window-top">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="code">
+                            <p>
+                                <span class="purple">const</span>
+                                developer =
+                                <span class="green">"Amora"</span>;
+                            </p>
+
+                            <p>
+                                <span class="purple">let</span>
+                                skills = [
+                            </p>
+
+                            <p class="indent">
+                                <span class="green">"Roblox"</span>,
+                            </p>
+
+                            <p class="indent">
+                                <span class="green">"JavaScript"</span>,
+                            </p>
+
+                            <p class="indent">
+                                <span class="green">"HTML/CSS"</span>,
+                            </p>
+
+                            <p class="indent">
+                                <span class="green">"Game Dev"</span>
+                            </p>
+
+                            <p>];</p>
+
+                            <p>
+                                <span class="purple">return</span>
+                                skills;
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="section">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+                    <span>01</span>
+                    <h2>من أنا؟</h2>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-text reveal">
+
+                        <h3>
+                            أحب بناء الأشياء من الصفر.
+                        </h3>
+
+                        <p>
+                            أنا مطور مهتم بتطوير الألعاب والمواقع والتجارب التفاعلية.
+                            أحب تجربة أفكار جديدة وتحويلها إلى مشاريع قابلة للاستخدام.
+                        </p>
+
+                        <p>
+                            أعمل على مشاريع باستخدام Roblox Studio وHTML وCSS
+                            وJavaScript وGodot وUnity وغيرها من الأدوات.
+                        </p>
+
+                        <p>
+                            هدفي هو الاستمرار في التعلم وصناعة مشاريع أفضل
+                            وأكثر احترافية مع الوقت.
+                        </p>
+
+                    </div>
+
+
+                    <div class="stats reveal">
+
+                        <div class="stat">
+                            <strong>10+</strong>
+                            <span>مشاريع</span>
+                        </div>
+
+                        <div class="stat">
+                            <strong>4+</strong>
+                            <span>تقنيات</span>
+                        </div>
+
+                        <div class="stat">
+                            <strong>∞</strong>
+                            <span>أفكار جديدة</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+                    <span>02</span>
+                    <h2>مهاراتي</h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill reveal">
+                        <div class="skill-icon">R</div>
+                        <h3>Roblox</h3>
+                        <p>Roblox Studio & Lua</p>
+                    </div>
+
+                    <div class="skill reveal">
+                        <div class="skill-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>Web Development</p>
+                    </div>
+
+                    <div class="skill reveal">
+                        <div class="skill-icon">H</div>
+                        <h3>HTML</h3>
+                        <p>Web Structure</p>
+                    </div>
+
+                    <div class="skill reveal">
+                        <div class="skill-icon">C</div>
+                        <h3>CSS</h3>
+                        <p>Modern UI Design</p>
+                    </div>
+
+                    <div class="skill reveal">
+                        <div class="skill-icon">G</div>
+                        <h3>Godot</h3>
+                        <p>Game Development</p>
+                    </div>
+
+                    <div class="skill reveal">
+                        <div class="skill-icon">U</div>
+                        <h3>Unity</h3>
+                        <p>C# Game Development</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects -->
+        <section id="projects" class="section projects-section">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+                    <span>03</span>
+                    <h2>مشاريعي</h2>
+                </div>
+
+                <p class="section-description reveal">
+                    مجموعة من المشاريع التي عملت عليها.
+                </p>
+
+
+                <div id="projectsContainer" class="projects-grid">
+
+                    <!-- Projects will be added using JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+
+            <div class="container">
+
+                <div class="contact-box reveal">
+
+                    <span class="small-title">
+                        04 — تواصل معي
+                    </span>
+
+                    <h2>
+                        عندك فكرة مشروع؟
+                    </h2>
+
+                    <p>
+                        يمكنك التواصل معي من خلال الروابط التالية.
+                    </p>
+
+                    <div class="contact-buttons">
+
+                        <a href="#" class="contact-btn">
+                            GitHub
+                        </a>
+
+                        <a href="https://discord.gg/fZxPH5Y6r" class="contact-btn" target="_blank">
+    Discord
+</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="year"></span> عمّوره — جميع الحقوق محفوظة
+            </p>
+
+            <a href="#home">
+                العودة للأعلى ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
